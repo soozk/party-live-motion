@@ -124,7 +124,7 @@ export const spotlight: Effect = {
     });
     face(g, L); /* 표정은 빛 위에 그려 또렷하게 유지 */
     if (t > 0) {
-      /* 상단 고정 댓글 */
+      /* 화면에 떠오르는 댓글 */
       g.save();
       g.globalAlpha = clamp((t / f.d1) * 2) * o;
       g.translate(197, 372 + (1 - pin) * 36);

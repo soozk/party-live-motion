@@ -14,7 +14,7 @@ export const EASE: Record<EaseName, [number, number, number, number]> = {
 export const EASE_FALL: [number, number, number, number] = [0.4, 0, 0.8, 0.9];
 
 export interface Feel {
-  d1: number; // heart/confetti: motion-burst, spot: motion-pin
+  d1: number; // heart/confetti: motion-burst, spot: motion-pop
   d2: number; // heart/confetti: motion-fall,  spot: motion-light
   d3?: number; // spot: motion-laugh
   st: number; // motion-stagger
@@ -69,12 +69,12 @@ export const SETS: MotionSet[] = [
   {
     id: 'spot',
     title: '스포트라이트',
-    desc: '내가 쓴 댓글이 상단에 고정되면 스포트라이트 받기',
+    desc: '내가 쓴 댓글이 화면에 떠오르면 스포트라이트를 받는 인터랙션',
     color: 'var(--green)',
     base: 'green',
     alt: null,
     pick: 1,
-    labels: ['motion-pin', 'motion-light', 'motion-laugh'],
+    labels: ['motion-pop', 'motion-light', 'motion-laugh'],
     feels: [
       { d1: 180, d2: 260, st: 30, d3: 110, e: 'ease-out' },
       { d1: 400, d2: 1000, st: 140, d3: 170, e: 'ease-in-out' },
