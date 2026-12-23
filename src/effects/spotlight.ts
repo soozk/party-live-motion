@@ -43,16 +43,12 @@ function face(g: CanvasRenderingContext2D, L: Laugh | null) {
   for (const m of [-1, 1]) {
     g.save();
     g.translate(m * 51.5, -4);
-    g.fillStyle = '#fff';
-    g.beginPath();
-    g.arc(0, 0, 43, Math.PI, 0);
-    g.quadraticCurveTo(0, -13 - L.y * 5, -43, 0);
-    g.fill();
+    /* 웃는 눈: 흰자 없이 ^ 모양만 */
     g.strokeStyle = '#121214';
-    g.lineWidth = 10;
+    g.lineWidth = 11;
     g.beginPath();
-    g.moveTo(-23, -13);
-    g.quadraticCurveTo(0, -41 - L.y * 3, 23, -13);
+    g.moveTo(-27, -9);
+    g.quadraticCurveTo(0, -43 - L.y * 3, 27, -9);
     g.stroke();
     g.restore();
   }
