@@ -93,3 +93,5 @@ html{scroll-padding-top:67px}
 
 /* 선택 이유 */
 .top p b{color:#fff;font-weight:700;white-space:nowrap}
+
+.top p + p{margin-top:12px}
