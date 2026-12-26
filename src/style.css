@@ -92,4 +92,4 @@ html{scroll-padding-top:67px}
 .change div:last-child dd{font-weight:500}
 
 /* 선택 이유 */
-.top p b{color:#fff;font-weight:700}
+.top p b{color:#fff;font-weight:700;white-space:nowrap}
