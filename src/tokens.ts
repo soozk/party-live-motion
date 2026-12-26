@@ -25,6 +25,7 @@ export interface MotionSet {
   id: SetId;
   title: string;
   desc: string;
+  reason: string; // 선택 이유. 선택한 느낌 이름은 화면에서 강조
   color: string;
   base: string; // 기본 화면 이미지
   alt: string | null; // 표정 교체 이미지
@@ -40,6 +41,7 @@ export const SETS: MotionSet[] = [
     id: 'heart',
     title: '하트 폭죽',
     desc: '노래 하이라이트에 터지는 하트 폭죽 인터랙션',
+    reason: "노래가 가장 고조되는 순간이라, 튀어 오르는 느낌의 '탄력 있게'를 선택했습니다.",
     color: 'var(--mint)',
     base: 'mint',
     alt: 'mintSwirl',
@@ -55,6 +57,7 @@ export const SETS: MotionSet[] = [
     id: 'confetti',
     title: '파티클',
     desc: '파티 라이브 분위기에 맞는 파티클 인터랙션',
+    reason: "파티의 들뜬 분위기가 바로 전해지도록, 빠르게 터지는 '경쾌하게'를 선택했습니다.",
     color: 'var(--lime)',
     base: 'lime',
     alt: 'limeWink',
@@ -70,6 +73,7 @@ export const SETS: MotionSet[] = [
     id: 'spot',
     title: '스포트라이트',
     desc: '내가 쓴 댓글이 화면에 떠오르면 스포트라이트를 받는 인터랙션',
+    reason: "내 댓글이 주목받는 순간을 충분히 느끼도록, 조명이 천천히 켜지는 '차분하게'를 선택했습니다.",
     color: 'var(--green)',
     base: 'green',
     alt: null,

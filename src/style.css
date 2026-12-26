@@ -90,3 +90,6 @@ html{scroll-padding-top:67px}
 .change div:first-child dt{font-weight:500}
 .change div:first-child dd{font-weight:300}
 .change div:last-child dd{font-weight:500}
+
+/* 선택 이유 */
+.top p b{color:#fff;font-weight:700}

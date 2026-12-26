@@ -6,6 +6,9 @@ const $ = (id: string) => document.getElementById(id)!;
 const phone = (si: number, fi: number, loop: boolean) =>
   `<button class="phone" data-s="${si}" data-f="${fi}" ${loop ? 'data-loop' : ''} aria-label="${SETS[si].title} ${NAMES[fi]} 다시 보기"><canvas></canvas></button>`;
 
+/* 선택 이유: 선택한 느낌 이름만 굵은 흰색으로 강조 */
+const why = (S: (typeof SETS)[number]): string => S.reason.replace(NAMES[S.pick], `<b>${NAMES[S.pick]}</b>`);
+
 export function buildPage(): void {
   const shown = SETS.map((S, i) => ({ S, i })).filter(({ S }) => hasEffect(S.id));
 
@@ -20,7 +23,7 @@ export function buildPage(): void {
       const mx = barMax(S),
         row = (k: string, v: string | number) => `<div><dt>${k}</dt><dd>${v}</dd></div>`;
       return (
-        `<section class="band sec" id="${S.id}" style="--c:${S.color}"><div class="top"><h2>${S.title}</h2><p>${S.desc}</p></div><div class="feels">` +
+        `<section class="band sec" id="${S.id}" style="--c:${S.color}"><div class="top"><h2>${S.title}</h2><p>${S.desc}</p><p>${why(S)}</p></div><div class="feels">` +
         S.feels
           .map(
             (f, j) => `<figure class="feel${j === S.pick ? ' on' : ''}">${phone(i, j, false)}<figcaption><div class="name">${NAMES[j]}${j === S.pick ? '<span>선택</span>' : ''}</div>
